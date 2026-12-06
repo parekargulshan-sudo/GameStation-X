@@ -2,7 +2,7 @@
 
 <resources>
     <!-- Common > UI Labels -->
-    <string name="common_ui_app_name">WinNative</string>
+    <string name="common_ui_app_name">GameStation X</string>
     <string name="common_ui_run">Run</string>
     <string name="common_ui_edit">Edit</string>
     <string name="common_ui_remove">Remove</string>
@@ -167,7 +167,7 @@
     <string name="common_ui_grant_all_files_access_browse">Grant all file access to browse folders directly.</string>
     <string name="common_ui_not_configured">Not configured</string>
     <string name="common_ui_reinstall">Reinstall</string>
-    <string name="common_ui_exit_app_confirm">Exit WinNative?</string>
+    <string name="common_ui_exit_app_confirm">Exit GameStation X?</string>
     <string name="common_ui_elements_count">%1$d elements</string>
     <string name="common_ui_disabled_placeholder">-- Disabled --</string>
     <string name="common_ui_enabled">Enabled</string>
